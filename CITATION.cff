@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Lipay flood model: dual-force inundation at a coastal campus"
+authors:
+  - family-names: Cruz
+    given-names: Austin John E.
+    affiliation: Lipay National High School
+  - family-names: Garcia
+    given-names: Edwina Mae N.
+    affiliation: Lipay National High School
+  - family-names: Manglicmot
+    given-names: Prince Rexie B.
+    affiliation: Lipay National High School
+  - family-names: Arizo
+    given-names: Erlyn Marave V.
+    affiliation: Lipay National High School
+version: "1.0.0"
+date-released: 2026-12-20
+license: MIT
+keywords: [compound flooding, cellular automaton, storm surge, local-inertial, flume, Zambales]

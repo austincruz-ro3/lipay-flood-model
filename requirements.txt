@@ -1,0 +1,10 @@
+numpy
+scipy
+pandas
+matplotlib
+openpyxl
+pyvinecopulib
+SALib
+utide
+pdfplumber
+netCDF4
