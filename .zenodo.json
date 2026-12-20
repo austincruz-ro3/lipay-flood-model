@@ -1,0 +1,14 @@
+{
+  "title": "Lipay flood model: dual-force inundation at a coastal campus",
+  "upload_type": "software",
+  "description": "Open code and data for a vectorized cellular-automaton flood model of Lipay National High School (Sta. Cruz, Zambales, Philippines), calibrated on a 1:95 Froude-scaled flume, with an independent shallow-water solver and the scripts that reproduce the results of the research paper.",
+  "creators": [
+    {"name": "Cruz, Austin John E.", "affiliation": "Lipay National High School"},
+    {"name": "Garcia, Edwina Mae N.", "affiliation": "Lipay National High School"},
+    {"name": "Manglicmot, Prince Rexie B.", "affiliation": "Lipay National High School"},
+    {"name": "Arizo, Erlyn Marave V.", "affiliation": "Lipay National High School"}
+  ],
+  "license": "MIT",
+  "keywords": ["compound flooding", "cellular automaton", "storm surge", "local-inertial", "flume", "Zambales"],
+  "version": "1.0.0"
+}
