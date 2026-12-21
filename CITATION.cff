@@ -11,10 +11,7 @@ authors:
   - family-names: Manglicmot
     given-names: Prince Rexie B.
     affiliation: Lipay National High School
-  - family-names: Arizo
-    given-names: Erlyn Marave V.
-    affiliation: Lipay National High School
-version: "1.0.0"
-date-released: 2026-12-20
+version: "1.0.1"
+date-released: 2026-12-21
 license: MIT
 keywords: [compound flooding, cellular automaton, storm surge, local-inertial, flume, Zambales]
