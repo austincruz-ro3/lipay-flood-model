@@ -94,4 +94,4 @@ Rain-only flow is validated against the flume. The sea side is verified (exact s
 
 ## Licence and citation
 
-Code under the MIT licence (see `LICENSE`). Data files keep the terms of their sources (UHSLC data: cite the University of Hawaii Sea Level Center). Please cite the archived release (see `CITATION.cff`).
+Code under the MIT licence (see `LICENSE`). Data files keep the terms of their sources (UHSLC data: cite the University of Hawaii Sea Level Center). Please cite the archived release, https://doi.org/10.5281/zenodo.25483148 (see CITATION.cff).
