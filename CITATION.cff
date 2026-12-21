@@ -12,6 +12,7 @@ authors:
     given-names: Prince Rexie B.
     affiliation: Lipay National High School
 version: "1.0.1"
+doi: 10.5281/zenodo.25483148
 date-released: 2026-12-21
 license: MIT
 keywords: [compound flooding, cellular automaton, storm surge, local-inertial, flume, Zambales]
