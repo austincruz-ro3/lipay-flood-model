@@ -5,10 +5,11 @@
   "creators": [
     {"name": "Cruz, Austin John E.", "affiliation": "Lipay National High School"},
     {"name": "Garcia, Edwina Mae N.", "affiliation": "Lipay National High School"},
-    {"name": "Manglicmot, Prince Rexie B.", "affiliation": "Lipay National High School"},
-    {"name": "Arizo, Erlyn Marave V.", "affiliation": "Lipay National High School"}
+    {"name": "Manglicmot, Prince Rexie B.", "affiliation": "Lipay National High School"}
   ],
-  "license": "MIT",
-  "keywords": ["compound flooding", "cellular automaton", "storm surge", "local-inertial", "flume", "Zambales"],
-  "version": "1.0.0"
+  "contributors": [
+    {"name": "Arizo, Erlyn Marave V.", "affiliation": "Lipay National High School", "type": "Supervisor"}
+  ],
+  "license": "mit",
+  "keywords": ["compound flooding", "cellular automaton", "storm surge", "local-inertial", "flume", "Zambales"]
 }
